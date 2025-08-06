@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Villa Obra — Produtos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__top">
+      <a class="header__logo" href="index.html">
+        <img src="data:image/png;base64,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" alt="Villa Obra logo" />
+        <span class="header__brand">Villa Obra</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Início</a>
+        <a href="quem-somos.html">Quem somos</a>
+        <a href="produtos.html" class="active">Produtos</a>
+        <a href="busca.html">Buscar</a>
+        <a href="contato.html">Contato</a>
+        <a href="cadastro.html">Cadastro</a>
+        <a href="pedidos.html">Pedidos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1>Nossos Produtos</h1>
+
+    <form class="filters">
+      <label>
+        Categoria
+        <select>
+          <option value="">Todas</option>
+          <option value="construcao">Construção</option>
+          <option value="acabamento">Acabamento</option>
+          <option value="decoracao">Decoração</option>
+          <option value="jardinagem">Jardinagem</option>
+        </select>
+      </label>
+      <label>
+        Preço
+        <select>
+          <option value="">Todos</option>
+          <option value="1">Até R$ 100</option>
+          <option value="2">R$ 100 – R$ 500</option>
+          <option value="3">Acima de R$ 500</option>
+        </select>
+      </label>
+      <label>
+        Ordenar por
+        <select>
+          <option value="relevancia">Relevância</option>
+          <option value="menor-preco">Menor preço</option>
+          <option value="maior-preco">Maior preço</option>
+          <option value="novidades">Novidades</option>
+        </select>
+      </label>
+    </form>
+
+    <div class="products-grid">
+      <!-- Produto 1 -->
+      <article class="product-card">
+        <img src="https://comercial.csn.com.br/sfsites/c/cms/delivery/media/MCX26SCC66PVEFTMHXTXFFZGCPT4?recordId=01tj0000002tJ4k&language=pt_BR&buyerId=3K03Z0000008OIA" alt="Cimento" />
+        <div class="product-card__body">
+          <span class="department-tag department-tag--construction">Construção</span>
+          <h3 class="product-card__title">Saco de Cimento 50kg</h3>
+          <div class="product-card__price">R$ 39,90</div>
+          <a href="produto.html" class="btn">Ver produto</a>
+        </div>
+      </article>
+      <!-- Produto 2 -->
+      <article class="product-card">
+        <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115" alt="Tijolos" />
+        <div class="product-card__body">
+          <span class="department-tag department-tag--construction">Construção</span>
+          <h3 class="product-card__title">Tijolos Cerâmicos (1000 unid.)</h3>
+          <div class="product-card__price">R$ 1.499,90</div>
+          <a href="produto.html" class="btn">Ver produto</a>
+        </div>
+      </article>
+      <!-- Produto 3 -->
+      <article class="product-card">
+        <img src="https://images.unsplash.com/photo-1600121848594-d8644e57abab" alt="Piso" />
+        <div class="product-card__body">
+          <span class="department-tag department-tag--finishing">Acabamento</span>
+          <h3 class="product-card__title">Piso Laminado 8mm</h3>
+          <div class="product-card__price">R$ 59,90/m²</div>
+          <a href="produto.html" class="btn">Ver produto</a>
+        </div>
+      </article>
+      <!-- Produto 4 -->
+      <article class="product-card">
+        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace" alt="Luminária" />
+        <div class="product-card__body">
+          <span class="department-tag department-tag--decoration">Decoração</span>
+          <h3 class="product-card__title">Luminária Pendente Industrial</h3>
+          <div class="product-card__price">R$ 249,90</div>
+          <a href="produto.html" class="btn">Ver produto</a>
+        </div>
+      </article>
+      <!-- Produto 5 -->
+      <article class="product-card">
+        <img src="https://images.unsplash.com/photo-1583845112209-ea1c78db2a9e" alt="Tinta" />
+        <div class="product-card__body">
+          <span class="department-tag department-tag--finishing">Acabamento</span>
+          <h3 class="product-card__title">Tinta Acrílica Fosco 18L</h3>
+          <div class="product-card__price">R$ 189,90</div>
+          <a href="produto.html" class="btn">Ver produto</a>
+        </div>
+      </article>
+      <!-- Produto 6 -->
+      <article class="product-card">
+        <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae" alt="Vaso" />
+        <div class="product-card__body">
+          <span class="department-tag department-tag--garden">Jardinagem</span>
+          <h3 class="product-card__title">Vaso de Cerâmica Grande</h3>
+          <div class="product-card__price">R$ 89,90</div>
+          <a href="produto.html" class="btn">Ver produto</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">© 2025 Villa Obra. Todos os direitos reservados.</div>
+    </div>
+  </footer>
+</body>
+</html>
